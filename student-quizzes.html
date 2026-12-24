@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Available quizzes · QuizFlow</title>
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="student">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="logo" href="student-dashboard.html"><img src="logo.svg" alt="">QuizFlow</a><nav aria-label="Student"><a href="student-dashboard.html">Home</a><a href="student-quizzes.html" aria-current=page>Quizzes</a><a href="student-results.html">Results</a><a href="student-history.html">Progress</a></nav><a href="login.html">Log out</a></div></header><main id="main" class="wrap page"><header class="head"><div><h1>Available quizzes</h1><p></p></div></header><div class="filterable"><label class="field">Search quizzes<input type="search" placeholder="Title or subject"><small>Text search is a design preview; use the status filters.</small></label><div class="filters" role="group" aria-label="Filter"><label><input class="sr" type="radio" name="s" id="f-all" checked><span>All</span></label><label><input class="sr" type="radio" name="s" id="f-active" ><span>Active</span></label><label><input class="sr" type="radio" name="s" id="f-scheduled" ><span>Scheduled</span></label><label><input class="sr" type="radio" name="s" id="f-completed" ><span>Completed</span></label><label><input class="sr" type="radio" name="s" id="f-expired" ><span>Expired</span></label></div><div class="grid two"><article class="card item" data-k="active"><span class="badge active">Active</span><h3>Database Normalization</h3><p>Database Systems · Ms. Khan</p><dl><dt>Duration</dt><dd>15 min</dd><dt>Questions</dt><dd>5</dd><dt>Marks</dt><dd>10</dd><dt>Deadline</dt><dd>30 Dec</dd></dl><a class="btn " href="student-instructions.html">View quiz</a></article><article class="card item" data-k="scheduled"><span class="badge scheduled">Scheduled</span><h3>Transactions and ACID</h3><p>Database Systems · Ms. Khan</p><dl><dt>Duration</dt><dd>20 min</dd><dt>Questions</dt><dd>10</dd><dt>Marks</dt><dd>20</dd><dt>Deadline</dt><dd>31 Dec</dd></dl><button class="btn" disabled>Opens 28 Dec</button></article><article class="card item" data-k="expired"><span class="badge expired">Expired</span><h3>Process Scheduling</h3><p>Operating Systems · Mr. Iqbal</p><dl><dt>Duration</dt><dd>15 min</dd><dt>Questions</dt><dd>8</dd><dt>Marks</dt><dd>16</dd><dt>Deadline</dt><dd>18 Dec</dd></dl><button class="btn" disabled>Closed</button></article><article class="card item" data-k="completed"><span class="badge completed">Completed</span><h3>SQL Joins</h3><p>Database Systems · Ms. Khan</p><dl><dt>Duration</dt><dd>20 min</dd><dt>Questions</dt><dd>10</dd><dt>Marks</dt><dd>10</dd><dt>Deadline</dt><dd>24 Dec</dd></dl><a class="btn ghost" href="student-results.html">View sample result</a></article></div></div></main>
+</body>
+</html>
